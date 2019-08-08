@@ -2,7 +2,7 @@ Welcome to the cors-anywhere wiki!
 
 # Use as a standalone proxy server #
 
-(from project [README]())
+(from project [README](https://github.com/Rob--W/cors-anywhere/blob/master/README.md))
 
 ```javascript
 // Listen on a specific host via the HOST environment variable
